@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#07111d">
+  <meta name="description" content="NEON FRONTIER — an original camera-powered laser tag game for your phone.">
+  <title>NEON FRONTIER — AR Laser Tag</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;0,900;1,700;1,800;1,900&family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app" class="app">
+    <div class="portrait-notice"><span>↻</span><b>ROTATE YOUR DEVICE</b><small>NEON FRONTIER is built for landscape play</small></div>
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Neon Frontier home"><span class="brand-mark"><i></i><i></i><i></i></span><span class="brand-name">NEON<span>FRONTIER</span></span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-btn active" data-screen="home">Home</button><button class="nav-btn" data-screen="armory">Armory</button><button class="nav-btn" data-screen="standings">Standings</button>
+      </nav>
+      <div class="top-profile"><span class="online-dot"></span><span>RANGER_07</span><span class="profile-avatar">R</span></div>
+    </header>
+
+    <main>
+      <section id="home" class="screen home-screen active">
+        <div class="home-copy"><div class="eyebrow"><span class="eyebrow-line"></span> FIELD OPERATIVE · LVL 08</div><h1>OWN THE<br><em>AFTERGLOW.</em></h1><p>Lock on. Light up. Make your mark.</p><div class="home-stats"><div><strong>1,280</strong><small>XP EARNED</small></div><span></span><div><strong>07</strong><small>MISSIONS</small></div><span></span><div><strong>84%</strong><small>ACCURACY</small></div></div></div>
+        <div class="hero-art" aria-label="A custom cyan and graphite laser blaster illustration">
+          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div><div class="art-crosshair">+</div><div class="art-tag">NF—01 <i>///</i></div>
+          <svg class="hero-blaster" viewBox="0 0 700 430" role="img" aria-label="Vesper pulse blaster">
+            <defs><linearGradient id="gunBody" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#415366"/><stop offset=".42" stop-color="#182735"/><stop offset="1" stop-color="#0a141f"/></linearGradient><linearGradient id="gunLight" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a3ffff"/><stop offset="1" stop-color="#07cddd"/></linearGradient><linearGradient id="grip" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#253747"/><stop offset="1" stop-color="#0b1722"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+            <g transform="translate(28 24) rotate(-8 340 210)">
+              <path d="M121 149h314l43 29h55l21 27-13 51-68 12-31 43H318l-23-26H183l-27-32-42-5-13-54 21-29z" fill="url(#gunBody)" stroke="#708699" stroke-width="3"/>
+              <path d="M79 183l-34 10-12 31 13 37 51 4 20-25-11-45z" fill="#111f2c" stroke="#566e80" stroke-width="3"/><path d="M35 207H7v13h30" fill="#758999"/><path d="M9 209h-22" stroke="#61f7ff" stroke-width="5" filter="url(#glow)"/>
+              <path d="M158 153l19-38 140-8 33 44" fill="#263a49" stroke="#71889b" stroke-width="3"/><path d="M186 145l20-23 91-5 19 24" fill="#0b1822"/><path d="M212 130h73" stroke="#40dfea" stroke-width="4" filter="url(#glow)"/>
+              <path d="M355 150l11-27 55 1 14 29" fill="#12212d" stroke="#738798" stroke-width="3"/><path d="M378 137h29" stroke="#a6ffff" stroke-width="4"/>
+              <path d="M191 272h132l27 29-11 91-46 19-52-12-34-79z" fill="url(#grip)" stroke="#586d7e" stroke-width="3"/><path d="M216 291l31 9-22 72-29-11zM266 299l27 2-17 78-26-5z" fill="#34495a" opacity=".8"/><path d="M192 276h134" stroke="#53f4fb" stroke-width="5"/>
+              <path d="M343 179l26 6 12 12-10 15-32-4-8-15z" fill="#101c27" stroke="#778c9d" stroke-width="2"/><path d="M338 192q16 25 34 4" fill="none" stroke="#57f3fa" stroke-width="3"/>
+              <path d="M446 182h49l24 21-13 45-45 7-13-31z" fill="#263847" stroke="#617789" stroke-width="3"/><path d="M478 198h28v6h-28zM474 211h27v6h-27z" fill="#4feaf2"/><circle cx="455" cy="254" r="8" fill="#83ff74" filter="url(#glow)"/>
+              <path d="M93 253h60M142 164h20" stroke="#a2b7c6" stroke-width="3"/><path d="M99 262h51" stroke="#42e8ef" stroke-width="3"/><text x="218" y="215" fill="#97aebb" font-family="monospace" font-size="15" letter-spacing="4">VESPER / 01</text><text x="415" y="282" fill="#62f9ff" font-family="monospace" font-size="10">PULSE CORE</text>
+            </g>
+          </svg>
+          <div class="hero-caption"><span>01 / 03</span><b>VESPER <i>PULSE</i></b><span>MK. II</span></div>
+        </div>
+        <aside class="rank-card"><div class="rank-top"><span>YOUR RANK</span><span class="rank-dots">•••</span></div><div class="rank-emblem"><span>✦</span></div><h3>PATHFINDER</h3><div class="rank-level">RANK 08 <span>·</span> 1,280 / 1,600 XP</div><div class="xp-track"><i></i></div><div class="rank-bottom"><span>TOP 18% THIS SEASON</span><b>↗</b></div></aside>
+        <button class="play-button" id="home-play"><span class="play-icon">▶</span><span>PLAY</span><small>ENTER THE ARENA</small><b>→</b></button>
+        <div class="season-note"><span class="season-pip"></span> SEASON 04 <i>·</i> NIGHT SHIFT <span class="weather-icon">☾</span></div>
+      </section>
+
+      <section id="armory" class="screen info-screen"><div class="section-heading"><span class="eyebrow">PERSONAL LOADOUT</span><h2>THE <em>ARMORY.</em></h2><p>Choose your signature pulse platform.</p></div><div class="weapon-grid">
+        <button class="weapon-card selected"><span class="weapon-index">01 / STANDARD</span><svg viewBox="0 0 260 115"><path d="M25 45h125l24 16h43l20 15-13 19-40 2-20 15h-50l-17-28H51L34 72H18z" fill="#263a49" stroke="#81a1b3" stroke-width="3"/><path d="M23 54H3v13h22M69 43l12-22h60l16 23M89 86h61l12 24-11 17-39-5-18-35" fill="#142330" stroke="#71889b" stroke-width="3"/><path d="M6 58h-9" stroke="#55faff" stroke-width="5"/><path d="M93 38h35" stroke="#55faff" stroke-width="4"/></svg><b>VESPER <i>PULSE</i></b><span class="weapon-meta">BALANCED · 30 ROUND</span><span class="equipped">EQUIPPED</span></button>
+        <button class="weapon-card locked"><span class="weapon-index">02 / PRECISION</span><div class="weapon-silhouette">╺━╸</div><b>LONGSHOT <i>XR</i></b><span class="weapon-meta">LOCKS AT RANK 12</span><span class="lock-icon">⌑</span></button>
+        <button class="weapon-card locked"><span class="weapon-index">03 / HEAVY</span><div class="weapon-silhouette">╺━━╸</div><b>RIFT <i>BREAKER</i></b><span class="weapon-meta">LOCKS AT RANK 16</span><span class="lock-icon">⌑</span></button></div></section>
+
+      <section id="standings" class="screen info-screen"><div class="section-heading"><span class="eyebrow">SEASON 04 · NIGHT SHIFT</span><h2>THE <em>LEADERBOARD.</em></h2><p>Every shot writes your story.</p></div><div class="leaderboard"><div class="leader-row leader-head"><span>RANK</span><span>OPERATIVE</span><span>WINS</span><span>XP</span></div><div class="leader-row"><b class="place gold">01</b><span class="leader-name"><i>V</i>VANTA</span><span>42</span><strong>8,940</strong></div><div class="leader-row"><b class="place silver">02</b><span class="leader-name"><i>K</i>KRAKEN_9</span><span>36</span><strong>7,520</strong></div><div class="leader-row"><b class="place bronze">03</b><span class="leader-name"><i>J</i>JUNO</span><span>31</span><strong>6,880</strong></div><div class="leader-row you-row"><b class="place">08</b><span class="leader-name"><i>R</i>RANGER_07 <small>YOU</small></span><span>07</span><strong>1,280</strong></div></div></section>
+
+      <section id="mode" class="screen mode-screen"><div class="mode-heading"><div><span class="eyebrow">SELECT YOUR DROP ZONE</span><h2>HOW DO YOU <em>PLAY?</em></h2></div><button class="back-link" data-back="home">← BACK TO BASE</button></div><div class="mode-grid">
+        <button class="mode-card solo-card" data-mode="solo"><span class="mode-number">01 — TRAINING</span><div class="mode-art drone-art"><i></i><i></i><i></i></div><span class="mode-label">SOLO <em>DRONES</em></span><span class="mode-desc">Hunt the swarm. Beat your best.</span><span class="mode-arrow">↗</span><span class="mode-chip">READY TO DEPLOY</span></button>
+        <button class="mode-card" data-mode="ffa"><span class="mode-number">02 — EVERY OPERATIVE</span><div class="mode-art ffa-art"><i>✦</i><i>✦</i><i>✦</i></div><span class="mode-label">FREE <em>FOR ALL</em></span><span class="mode-desc">No allies. No second chances.</span><span class="mode-arrow">↗</span><span class="mode-chip">ROOM CODE MATCH</span></button>
+        <button class="mode-card" data-mode="teams"><span class="mode-number">03 — SQUAD PLAY</span><div class="mode-art teams-art"><i>◈</i><i>◈</i><i>◈</i><i>◈</i></div><span class="mode-label"><em>TEAMS</em></span><span class="mode-desc">Four in. One squad out.</span><span class="mode-arrow">↗</span><span class="mode-chip">ROOM CODE MATCH</span></button>
+      </div><div class="mode-foot"><span><i></i> CAMERA USED LOCALLY ONLY</span><span>NO VIDEO IS RECORDED OR UPLOADED</span></div></section>
+
+      <section id="lobby" class="screen lobby-screen"><div class="lobby-header"><div><span class="eyebrow">SQUAD DEPLOYMENT · <b id="lobby-mode">SOLO DRONES</b></span><h2>READY <em>UP.</em></h2></div><div class="room-code-wrap"><small>ROOM CODE</small><div class="room-code" id="room-code">N F 4 X</div></div></div><div class="lobby-main"><div class="player-slots" id="player-slots"></div><aside class="lobby-loadout"><div class="loadout-label">YOUR LOADOUT</div><div class="mini-weapon"><svg viewBox="0 0 260 115"><path d="M25 45h125l24 16h43l20 15-13 19-40 2-20 15h-50l-17-28H51L34 72H18z" fill="#263a49" stroke="#81a1b3" stroke-width="3"/><path d="M23 54H3v13h22M69 43l12-22h60l16 23M89 86h61l12 24-11 17-39-5-18-35" fill="#142330" stroke="#71889b" stroke-width="3"/><path d="M6 58h-9" stroke="#55faff" stroke-width="5"/></svg></div><strong>VESPER <i>PULSE</i></strong><span>30 ROUND · STANDARD</span><div class="lobby-tip">✦ <span>Tip: Keep moving. Drones track a stationary target.</span></div></aside></div><div class="lobby-footer"><button class="back-link" data-back="mode">← CHANGE MODE</button><div class="lobby-status"><i></i><span id="lobby-status-text">WAITING FOR OPERATIVES</span></div><button id="start-match" class="start-button"><span>START MATCH</span><b>→</b></button></div></section>
+
+      <section id="match" class="screen match-screen">
+        <video id="camera-feed" autoplay playsinline muted></video><div class="camera-fallback"></div><canvas id="game-canvas"></canvas><div class="match-vignette"></div>
+        <div class="match-header"><button id="pause-btn" class="hud-button pause-button" aria-label="Pause">Ⅱ</button><div class="timer-block"><span>TIME REMAINING</span><b id="timer">01:30</b></div><div class="match-mode-label"><i></i><span id="match-mode-name">DRONE HUNT</span></div><div class="score-block"><span>SCORE</span><b id="score">0000</b></div></div>
+        <div class="health-panel"><span class="hud-caption">INTEGRITY</span><b id="health-value">100</b><span class="health-unit">%</span><div class="health-track"><i id="health-fill"></i></div><div class="health-markers"><i></i><i></i><i></i><i></i><i></i></div><button id="aim-btn" class="aim-button"><span>⌖</span> AIM <small>1.5×</small></button></div>
+        <div class="match-hint" id="match-hint"><i>◉</i> KEEP THE PLAYER IN VIEW</div>
+        <div class="crosshair" id="crosshair"><i class="ch-top"></i><i class="ch-right"></i><i class="ch-bottom"></i><i class="ch-left"></i><b></b></div>
+        <div class="hit-flash" id="hit-flash"></div><div id="damage-layer" class="damage-layer"></div>
+        <div class="offscreen-arrow" id="offscreen-arrow"><span>⌃</span><small>DRONE</small></div>
+        <div class="ammo-panel"><div class="ammo-count"><b id="ammo-count">30</b><span>/ 30</span></div><span class="hud-caption">PULSE CELLS</span><div class="ammo-track" id="ammo-track"></div><div class="ammo-actions"><button id="reload-btn" class="reload-button"><span>↻</span> RELOAD <small>R</small></button><button id="fire-btn" class="fire-button"><span class="fire-ring"><i></i></span><b>FIRE</b></button></div></div>
+        <div class="match-bottom-left"><span>VESPER <i>PULSE</i></span><small>MK. II <b>·</b> SEMI-AUTO</small></div><div class="match-bottom-right"><span class="connection-dot"></span><span id="camera-status">CAMERA READY</span><span class="gyro-tag" id="gyro-status">DRAG TO AIM</span></div>
+        <div class="pause-overlay" id="pause-overlay"><div class="pause-card"><span class="eyebrow">FIELD PAUSED</span><h2>TAKE A <em>BREATHER.</em></h2><p>Your session stays on this device.</p><button id="resume-btn" class="start-button">RESUME MATCH <b>→</b></button><button id="quit-btn" class="back-link">QUIT TO BASE</button></div></div>
+      </section>
+
+      <section id="victory" class="screen victory-screen"><div class="victory-heading"><span class="eyebrow">FIELD REPORT · OPERATION AFTERGLOW</span><h1 id="result-title">MISSION <em>COMPLETE.</em></h1><p id="result-subtitle">The night belongs to you.</p><div class="result-score"><small>FINAL SCORE</small><b id="final-score">0000</b><span>+ <i id="earned-xp">240</i> XP</span></div></div><div class="podium"><div class="podium-person second"><div class="podium-avatar">V</div><b>VANTA</b><small>720 PTS</small><div class="podium-block"><strong>02</strong></div></div><div class="podium-person first"><div class="crown">✦</div><div class="podium-avatar">R</div><b>RANGER_07</b><small id="winner-points">1,280 PTS</small><div class="podium-block"><strong>01</strong></div></div><div class="podium-person third"><div class="podium-avatar">J</div><b>JUNO</b><small>610 PTS</small><div class="podium-block"><strong>03</strong></div></div></div><div class="victory-actions"><button id="play-again" class="play-button compact"><span class="play-icon">▶</span><span>PLAY AGAIN</span><b>→</b></button><button class="back-link" data-back="home">RETURN TO BASE</button></div></section>
+    </main>
+    <div class="toast" id="toast" role="status"></div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
