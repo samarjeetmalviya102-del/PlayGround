@@ -29,7 +29,8 @@
       area.innerHTML='<div class="player-slot"><div class="slot-avatar">R</div><div class="slot-info"><b class="slot-name">RANGER_07</b><span class="slot-weapon">VESPER PULSE</span></div><span class="host-tag">HOST</span><span class="slot-ready"><i></i> READY</span></div><div class="player-slot empty-slot"><div class="slot-avatar">+</div><div class="slot-info"><b class="slot-name">WAITING FOR PLAYER</b><span class="slot-weapon">SHARE THE ROOM CODE</span></div><span class="slot-ready">OPEN</span></div><div class="player-slot empty-slot"><div class="slot-avatar">+</div><div class="slot-info"><b class="slot-name">WAITING FOR PLAYER</b><span class="slot-weapon">—</span></div><span class="slot-ready">OPEN</span></div><div class="player-slot empty-slot"><div class="slot-avatar">+</div><div class="slot-info"><b class="slot-name">WAITING FOR PLAYER</b><span class="slot-weapon">—</span></div><span class="slot-ready">OPEN</span></div>';
     }
   }
-  $('#home-play').addEventListener('click',()=>showScreen('mode'));
+  $('#home-play').addEventListener('click',()=>{setMode('solo');showScreen('lobby')});
+  $('#direct-solo').addEventListener('click',()=>{setMode('solo');startMatch();});
   $$('.nav-btn').forEach(btn=>btn.addEventListener('click',()=>showScreen(btn.dataset.screen)));
   $$('.mode-card').forEach(btn=>btn.addEventListener('click',()=>{setMode(btn.dataset.mode);showScreen('lobby')}));
   $$('[data-back]').forEach(btn=>btn.addEventListener('click',()=>showScreen(btn.dataset.back)));
